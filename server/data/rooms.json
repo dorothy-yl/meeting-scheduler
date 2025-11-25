@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "第一会议室",
+    "capacity": 10,
+    "equipment": [
+      "Projector",
+      "Whiteboard"
+    ],
+    "status": "available",
+    "location": "Floor 2, East Wing"
+  },
+  {
+    "id": 2,
+    "name": "第二会议室",
+    "capacity": 4,
+    "equipment": [
+      "TV"
+    ],
+    "status": "available",
+    "location": "Floor 2, West Wing"
+  },
+  {
+    "id": 3,
+    "name": "董事会会议室",
+    "capacity": 20,
+    "equipment": [
+      "Projector",
+      "Video Conf",
+      "Whiteboard"
+    ],
+    "status": "available",
+    "location": "Floor 3, Executive Suite"
+  },
+  {
+    "id": 4,
+    "name": "小型讨论室",
+    "capacity": 2,
+    "equipment": [
+      "Whiteboard"
+    ],
+    "status": "available",
+    "location": "Floor 1, Lobby Area"
+  },
+  {
+    "id": 1763797432514,
+    "name": "第三会议室",
+    "capacity": 10,
+    "location": "Floor 2, Central Wing",
+    "equipment": [
+      "Wifi",
+      "Projector"
+    ],
+    "status": "available"
+  },
+  {
+    "id": 1763797468953,
+    "name": "第四会议室",
+    "capacity": 5,
+    "location": "Floor 1, North Wing",
+    "equipment": [
+      "Wifi",
+      "TV"
+    ],
+    "status": "available"
+  },
+  {
+    "id": 1763797506332,
+    "name": "第五会议室",
+    "capacity": 5,
+    "location": "Floor 1, South Wing",
+    "equipment": [
+      "Wifi",
+      "Whiteboard"
+    ],
+    "status": "available"
+  },
+  {
+    "id": 1763797617800,
+    "name": "培训室",
+    "capacity": 5,
+    "location": "Floor 2, Training Center",
+    "equipment": [
+      "Wifi",
+      "Projector",
+      "Whiteboard"
+    ],
+    "status": "available"
+  }
+]
